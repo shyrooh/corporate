@@ -15,17 +15,17 @@
     "deploy": "astro build && wrangler deploy"
   },
   "dependencies": {
-    "astro": "^7.4.14",
+    "astro": "^7.5.3",
     "sharp": "^0.35.6",
-    "three": "^0.187.0"
+    "three": "^0.188.0"
   },
   "private": true,
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@biomejs/biome": "^2.5.15",
-    "@types/three": "^0.187.0",
+    "@biomejs/biome": "^2.6.12",
+    "@types/three": "^0.188.0",
     "typescript": "^6.0.3",
-    "wrangler": "^4.171.0"
+    "wrangler": "^4.177.0"
   },
   "packageManager": "pnpm@11.6.0"
 }
